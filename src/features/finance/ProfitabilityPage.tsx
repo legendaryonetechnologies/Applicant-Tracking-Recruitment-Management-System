@@ -72,12 +72,12 @@ export const ProfitabilityPage: React.FC = () => {
         <div className="h-[280px]">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={chartData} margin={{ top: 10, right: 16, left: 10, bottom: 0 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" vertical={false} />
-              <XAxis dataKey="name" tick={{ fontSize: 12, fill: 'var(--muted-foreground)' }} />
-              <YAxis tick={{ fontSize: 11, fill: 'var(--muted-foreground)' }} tickFormatter={(v) => `₹${(v / 100000).toFixed(0)}L`} />
+              <CartesianGrid strokeDasharray="3 3" stroke="rgb(var(--border))" vertical={false} />
+              <XAxis dataKey="name" tick={{ fontSize: 12, fill: 'rgb(var(--muted-foreground))' }} />
+              <YAxis tick={{ fontSize: 11, fill: 'rgb(var(--muted-foreground))' }} tickFormatter={(v) => `₹${(v / 100000).toFixed(0)}L`} />
               <Tooltip
                 formatter={(v: number) => formatINR(v * 100)}
-                contentStyle={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 12 }}
+                contentStyle={{ backgroundColor: 'rgb(var(--surface))', borderColor: 'rgb(var(--border))', borderRadius: 8, fontSize: 12 }}
               />
               <Bar dataKey="value" radius={[6, 6, 0, 0]}>
                 {chartData.map((d, i) => (

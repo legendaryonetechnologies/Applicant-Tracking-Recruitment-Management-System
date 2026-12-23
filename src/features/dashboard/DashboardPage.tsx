@@ -393,13 +393,13 @@ export const DashboardPage: React.FC = () => {
           <div className="h-[260px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={computed.funnel} margin={{ top: 8, right: 12, left: -12, bottom: 0 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" vertical={false} />
-                <XAxis dataKey="stage" tick={{ fontSize: 12, fill: 'var(--muted-foreground)' }} />
-                <YAxis tick={{ fontSize: 12, fill: 'var(--muted-foreground)' }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="rgb(var(--border))" vertical={false} />
+                <XAxis dataKey="stage" tick={{ fontSize: 12, fill: 'rgb(var(--muted-foreground))' }} />
+                <YAxis tick={{ fontSize: 12, fill: 'rgb(var(--muted-foreground))' }} />
                 <Tooltip
                   contentStyle={{
-                    backgroundColor: 'var(--surface)',
-                    borderColor: 'var(--border)',
+                    backgroundColor: 'rgb(var(--surface))',
+                    borderColor: 'rgb(var(--border))',
                     borderRadius: 8,
                     fontSize: 12,
                   }}
@@ -443,8 +443,8 @@ export const DashboardPage: React.FC = () => {
                 </Pie>
                 <Tooltip
                   contentStyle={{
-                    backgroundColor: 'var(--surface)',
-                    borderColor: 'var(--border)',
+                    backgroundColor: 'rgb(var(--surface))',
+                    borderColor: 'rgb(var(--border))',
                     borderRadius: 8,
                     fontSize: 12,
                   }}
@@ -485,10 +485,10 @@ export const DashboardPage: React.FC = () => {
           <div className="h-[240px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={computed.workloadData} margin={{ top: 5, right: 8, left: -16, bottom: 0 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" vertical={false} />
-                <XAxis dataKey="name" tick={{ fontSize: 12, fill: 'var(--muted-foreground)' }} />
-                <YAxis tick={{ fontSize: 12, fill: 'var(--muted-foreground)' }} />
-                <Tooltip contentStyle={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 12 }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="rgb(var(--border))" vertical={false} />
+                <XAxis dataKey="name" tick={{ fontSize: 12, fill: 'rgb(var(--muted-foreground))' }} />
+                <YAxis tick={{ fontSize: 12, fill: 'rgb(var(--muted-foreground))' }} />
+                <Tooltip contentStyle={{ backgroundColor: 'rgb(var(--surface))', borderColor: 'rgb(var(--border))', borderRadius: 8, fontSize: 12 }} />
                 <Bar dataKey="apps" name="Active Apps" fill="#753D5B" radius={[4, 4, 0, 0]} />
                 <Bar dataKey="openings" name="Assigned Openings" fill="#DD896E" radius={[4, 4, 0, 0]} />
               </BarChart>
@@ -513,12 +513,12 @@ export const DashboardPage: React.FC = () => {
           <div className="h-[240px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={revenueComparison} margin={{ top: 5, right: 12, left: 0, bottom: 0 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" vertical={false} />
-                <XAxis dataKey="name" tick={{ fontSize: 12, fill: 'var(--muted-foreground)' }} />
-                <YAxis tick={{ fontSize: 11, fill: 'var(--muted-foreground)' }} tickFormatter={(v) => `₹${(v / 100000).toFixed(0)}L`} />
+                <CartesianGrid strokeDasharray="3 3" stroke="rgb(var(--border))" vertical={false} />
+                <XAxis dataKey="name" tick={{ fontSize: 12, fill: 'rgb(var(--muted-foreground))' }} />
+                <YAxis tick={{ fontSize: 11, fill: 'rgb(var(--muted-foreground))' }} tickFormatter={(v) => `₹${(v / 100000).toFixed(0)}L`} />
                 <Tooltip
                   formatter={(v: number) => formatINR(v * 100)}
-                  contentStyle={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 12 }}
+                  contentStyle={{ backgroundColor: 'rgb(var(--surface))', borderColor: 'rgb(var(--border))', borderRadius: 8, fontSize: 12 }}
                 />
                 <Bar dataKey="amount" radius={[6, 6, 0, 0]}>
                   <Cell fill="#467AAB" />

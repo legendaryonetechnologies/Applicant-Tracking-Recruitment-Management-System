@@ -116,7 +116,7 @@ export const AppLayout: React.FC = () => {
   const renderSidebarContent = (isMobile = false) => {
     const collapsed = !isMobile && sidebarCollapsed;
     return (
-      <div className="flex h-full flex-col bg-sidebar text-sidebar-fg select-none">
+      <div className="flex h-full flex-col bg-sidebar text-sidebar-foreground select-none">
         {/* Brand Header */}
         <div
           className={cn(
@@ -212,7 +212,7 @@ export const AppLayout: React.FC = () => {
                               collapsed ? 'justify-center p-2.5' : 'px-2.5 py-1.5',
                               isActive
                                 ? 'bg-sidebar-active text-sidebar-active-fg font-semibold'
-                                : 'text-sidebar-fg/85 hover:bg-sidebar-hover hover:text-white'
+                                : 'text-sidebar-foreground/90 hover:bg-sidebar-hover hover:text-white'
                             )
                           }
                         >

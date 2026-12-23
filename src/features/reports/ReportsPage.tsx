@@ -135,10 +135,10 @@ export const ReportsPage: React.FC = () => {
           <div className="h-[260px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={analytics.funnel} margin={{ left: -12, right: 8 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" vertical={false} />
-                <XAxis dataKey="stage" tick={{ fontSize: 12, fill: 'var(--muted-foreground)' }} />
-                <YAxis tick={{ fontSize: 12, fill: 'var(--muted-foreground)' }} />
-                <Tooltip contentStyle={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 12 }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="rgb(var(--border))" vertical={false} />
+                <XAxis dataKey="stage" tick={{ fontSize: 12, fill: 'rgb(var(--muted-foreground))' }} />
+                <YAxis tick={{ fontSize: 12, fill: 'rgb(var(--muted-foreground))' }} />
+                <Tooltip contentStyle={{ backgroundColor: 'rgb(var(--surface))', borderColor: 'rgb(var(--border))', borderRadius: 8, fontSize: 12 }} />
                 <Bar dataKey="count" fill="#753D5B" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
@@ -150,10 +150,10 @@ export const ReportsPage: React.FC = () => {
           <div className="h-[260px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={analytics.sourceData} layout="vertical" margin={{ left: 20, right: 16 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" horizontal={false} />
-                <XAxis type="number" tick={{ fontSize: 11, fill: 'var(--muted-foreground)' }} />
-                <YAxis type="category" dataKey="name" width={140} tick={{ fontSize: 11, fill: 'var(--muted-foreground)' }} />
-                <Tooltip contentStyle={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 12 }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="rgb(var(--border))" horizontal={false} />
+                <XAxis type="number" tick={{ fontSize: 11, fill: 'rgb(var(--muted-foreground))' }} />
+                <YAxis type="category" dataKey="name" width={140} tick={{ fontSize: 11, fill: 'rgb(var(--muted-foreground))' }} />
+                <Tooltip contentStyle={{ backgroundColor: 'rgb(var(--surface))', borderColor: 'rgb(var(--border))', borderRadius: 8, fontSize: 12 }} />
                 <Bar dataKey="count" fill="#467AAB" radius={[0, 6, 6, 0]} />
               </BarChart>
             </ResponsiveContainer>
