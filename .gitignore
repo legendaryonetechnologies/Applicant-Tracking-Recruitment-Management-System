@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Caches and temp
+.eslintcache
+*.tsbuildinfo
+*.log
+tmp/
+.tmp/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Deployment
+.vercel/
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Local exports / private uploads
+*.backup.json
+uploads/
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

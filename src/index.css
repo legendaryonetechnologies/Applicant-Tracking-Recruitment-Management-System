@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #F8F6F4;
+    --foreground: #332B38;
+
+    --surface: #FFFFFF;
+    --surface-secondary: #F1EAF0;
+    --surface-elevated: #FFFFFF;
+    --surface-warm: #FFF1E9;
+
+    --sidebar-bg: #302238;
+    --sidebar-fg: #F3EDF2;
+    --sidebar-muted: #B9A9BE;
+    --sidebar-border: #44334D;
+    --sidebar-hover: rgba(255, 255, 255, 0.08);
+    --sidebar-active: #EDDFE8;
+    --sidebar-active-fg: #302238;
+
+    --primary: #753D5B;
+    --primary-hover: #62314B;
+    --primary-foreground: #FFFFFF;
+
+    --secondary: #A47C96;
+    --secondary-foreground: #FFFFFF;
+
+    --accent: #DD896E;
+    --accent-foreground: #332B38;
+
+    --operational: #467AAB;
+
+    --muted: #F1EAF0;
+    --muted-foreground: #6F6473;
+    --text-muted: #807587;
+
+    --border: #E7DEE5;
+    --input: #DDD2DC;
+    --ring: #753D5B;
+  }
+
+  .dark {
+    --background: #19151E;
+    --foreground: #F7F2F7;
+
+    --surface: #2E2536;
+    --surface-secondary: #352B3F;
+    --surface-elevated: #3D3044;
+    --surface-warm: #3A2C2A;
+
+    --sidebar-bg: #251D2E;
+    --sidebar-fg: #F7F2F7;
+    --sidebar-muted: #A99AAF;
+    --sidebar-border: #3E314A;
+    --sidebar-hover: rgba(255, 255, 255, 0.07);
+    --sidebar-active: #3D3044;
+    --sidebar-active-fg: #F7F2F7;
+
+    --primary: #D6A6C5;
+    --primary-hover: #E2BCD5;
+    --primary-foreground: #251D2E;
+
+    --secondary: #A47C96;
+    --secondary-foreground: #19151E;
+
+    --accent: #FFAD92;
+    --accent-foreground: #251D2E;
+
+    --operational: #8AB9EF;
+
+    --muted: #352B3F;
+    --muted-foreground: #C5B8CB;
+    --text-muted: #A99AAF;
+
+    --border: #50405B;
+    --input: #5B4968;
+    --ring: #D6A6C5;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    height: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: Figtree, 'Plus Jakarta Sans', system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(117, 61, 91, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(117, 61, 91, 0.45);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(214, 166, 197, 0.25);
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print helpers */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
